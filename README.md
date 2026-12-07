@@ -11,6 +11,7 @@ Presentar el trabajo del equipo y practicar un flujo de colaboración basado en 
 - `index.html`: página de inicio.
 - `estilos.css`: estilos compartidos.
 - `paginas/acerca-del-proyecto.html`: presentación del proyecto.
+- `paginas/trabajo-colaborativo.html`: guía del flujo de colaboración.
 
 ## Trabajo en equipo
 
