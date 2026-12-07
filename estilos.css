@@ -31,3 +31,18 @@ nav a:hover, nav a[aria-current="page"] { color: var(--brand); }
 .site-footer { padding: 22px 0; background: var(--ink); color: #dce3f2; }
 .site-footer p { margin: 0; font-size: .9rem; }
 @media (max-width: 600px) { .header-content { align-items: flex-start; flex-direction: column; padding: 18px 0; gap: 10px; } nav { gap: 16px; } .hero { padding: 72px 0; } }
+/* Accesibilidad: foco visible para navegación con teclado */
+a:focus-visible, .button:focus-visible {
+  outline: 3px solid #f0a51b;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+::selection { background: #dce5ff; color: var(--ink); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
