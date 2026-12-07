@@ -23,13 +23,9 @@ En GitHub, entra a **Settings → Pages** y selecciona **Deploy from a branch**,
 
 Cuando GitHub Pages termine de publicar, agrega aquí el enlace del sitio:
 
-**Sitio publicado:** pendiente de activar/verificar GitHub Pages.
+**Sitio publicado:** https://andresmarin-desarrollador.github.io/proyecto-final/
 
 ## Integrantes y roles
 
-Completar con los nombres reales y roles asignados por el equipo antes de la entrega.
-
-- Líder: pendiente de confirmar.
-- Organizador: pendiente de confirmar.
-- Revisor principal: pendiente de confirmar.
-- Presentador: pendiente de confirmar.
+- Integrante: Andresmarin-desarrollador (desarrollo individual).
+- Responsabilidades: estructura, estilos, contenido, documentación y publicación.
